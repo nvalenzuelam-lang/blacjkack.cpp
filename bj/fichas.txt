@@ -1,0 +1,6 @@
+Nicolas 6000
+Pepe 1050
+aaa 250
+hola 999
+holi 999
+nicolas 0
